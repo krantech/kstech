@@ -1,0 +1,32 @@
+/* alio-ux.css — loading placeholders, offline bar, calmer empty states. Frontend only; uses the theme's own variables so Crystal and Futuristic both work. */
+
+/* ── Offline bar ── */
+.ks-offline{display:none!important}
+.ks-netbar{position:fixed;left:50%;top:70px;z-index:100000;transform:translate(-50%,-8px);opacity:0;pointer-events:none;
+  display:flex;align-items:center;gap:8px;max-width:calc(100vw - 24px);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;line-height:1.2;
+  color:#fff;box-shadow:0 6px 20px -8px rgba(0,0,0,.6);transition:opacity .2s ease,transform .2s ease}
+.ks-netbar.show{opacity:1;transform:translate(-50%,0)}
+.ks-netbar.off{background:#4a4f5a}
+.ks-netbar.on{background:#2f7d5b}
+.ks-netbar::before{content:'';width:8px;height:8px;border-radius:50%;flex:none;background:#f0b35a}
+.ks-netbar.on::before{background:#b8f0d3}
+@media(prefers-reduced-motion:reduce){.ks-netbar{transition:none}}
+
+/* ── Calmer empty states ── */
+.admin-empty:not(.ks-ld),.community-empty:not(.ks-ld){text-align:center;color:var(--sub,inherit);padding:28px 18px;line-height:1.5}
+.admin-empty:not(.ks-ld)::before,.community-empty:not(.ks-ld)::before{content:'';display:block;width:42px;height:42px;margin:0 auto 12px;opacity:.38;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 13l2.5-7.5A2 2 0 0 1 7.4 4h9.2a2 2 0 0 1 1.9 1.5L21 13'/%3E%3Cpath d='M3 13v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5h-5.5a2 2 0 0 1-2 1.5h-3a2 2 0 0 1-2-1.5z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 13l2.5-7.5A2 2 0 0 1 7.4 4h9.2a2 2 0 0 1 1.9 1.5L21 13'/%3E%3Cpath d='M3 13v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5h-5.5a2 2 0 0 1-2 1.5h-3a2 2 0 0 1-2-1.5z'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* ── Touch feel ── */
+html{-webkit-tap-highlight-color:transparent}
+button,a,[role="button"],.btn,.app-card,.feature-card,.ks-chat-row,.dm-chip,.dm-tab,.nav-icon-btn{touch-action:manipulation}
+html body :is(.btn,.app-card,.feature-card,.nav-icon-btn,.ks-chat-row,.dm-chip,.dm-tab,.back-btn):not(:disabled):active{transform:scale(.97);transition:transform .08s ease}
+:is(a,button,[tabindex]):focus-visible{outline:2px solid var(--accent,#5b9dff);outline-offset:2px;border-radius:inherit}
+
+/* ── Soft page fade (opacity only, so fixed screens such as chats are never shifted) ── */
+@keyframes ksPgIn{from{opacity:0}to{opacity:1}}
+#app.ks-pg-in{animation:ksPgIn .2s ease-out}
+@media(prefers-reduced-motion:reduce){#app.ks-pg-in{animation:none}html body :is(.btn,.app-card,.feature-card,.nav-icon-btn,.ks-chat-row,.dm-chip,.dm-tab,.back-btn):active{transform:none}}
+
+/* ── Images fade in when they arrive ── */
+img.ks-fade{opacity:0;transition:opacity .25s ease}

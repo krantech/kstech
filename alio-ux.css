@@ -1,0 +1,33 @@
+/* alio-ux.css — loading placeholders, offline bar, calmer empty states. Frontend only; uses the theme's own variables so Crystal and Futuristic both work. */
+
+/* ── Loading placeholders (grey blocks with a moving shine) ── */
+.ksk-host{padding:4px 0!important;text-align:left!important;color:transparent!important;font-size:0!important}
+.ksk-host::before{display:none!important}
+.ksk{display:block;border-radius:8px;background:linear-gradient(90deg,color-mix(in srgb,var(--text,#888) 8%,transparent) 20%,color-mix(in srgb,var(--text,#888) 17%,transparent) 45%,color-mix(in srgb,var(--text,#888) 8%,transparent) 70%);background-size:300% 100%;animation:kskShine 1.35s ease-in-out infinite}
+@keyframes kskShine{from{background-position:100% 0}to{background-position:0 0}}
+.ksk-row{display:flex;align-items:center;gap:12px;padding:10px 8px}
+.ksk-col{flex:1;min-width:0;display:flex;flex-direction:column;gap:9px}
+.ksk-av{width:50px;height:50px;border-radius:50%;flex:none}
+.ksk-av.sm{width:34px;height:34px}
+.ksk-l1{height:13px;width:46%}.ksk-l2{height:11px;width:78%}.ksk-l3{height:12px;width:92%}.ksk-bl{height:150px;width:100%;border-radius:14px}
+.ksk-card{padding:14px;margin:0 0 12px;border-radius:18px;background:color-mix(in srgb,var(--text,#888) 4%,transparent);display:flex;flex-direction:column;gap:10px}
+.ksk-head{display:flex;align-items:center;gap:10px}
+.ksk-lines{display:flex;flex-direction:column;gap:10px;padding:8px 2px}
+@media(prefers-reduced-motion:reduce){.ksk{animation:none}}
+
+/* ── Offline bar ── */
+.ks-offline{display:none!important}
+.ks-netbar{position:fixed;left:50%;top:70px;z-index:100000;transform:translate(-50%,-8px);opacity:0;pointer-events:none;
+  display:flex;align-items:center;gap:8px;max-width:calc(100vw - 24px);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;line-height:1.2;
+  color:#fff;box-shadow:0 6px 20px -8px rgba(0,0,0,.6);transition:opacity .2s ease,transform .2s ease}
+.ks-netbar.show{opacity:1;transform:translate(-50%,0)}
+.ks-netbar.off{background:#4a4f5a}
+.ks-netbar.on{background:#2f7d5b}
+.ks-netbar::before{content:'';width:8px;height:8px;border-radius:50%;flex:none;background:#f0b35a}
+.ks-netbar.on::before{background:#b8f0d3}
+@media(prefers-reduced-motion:reduce){.ks-netbar{transition:none}}
+
+/* ── Calmer empty states ── */
+.admin-empty:not(.ksk-host),.community-empty:not(.ksk-host){text-align:center;color:var(--sub,inherit);padding:28px 18px;line-height:1.5}
+.admin-empty:not(.ksk-host)::before,.community-empty:not(.ksk-host)::before{content:'';display:block;width:42px;height:42px;margin:0 auto 12px;opacity:.38;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 13l2.5-7.5A2 2 0 0 1 7.4 4h9.2a2 2 0 0 1 1.9 1.5L21 13'/%3E%3Cpath d='M3 13v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5h-5.5a2 2 0 0 1-2 1.5h-3a2 2 0 0 1-2-1.5z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 13l2.5-7.5A2 2 0 0 1 7.4 4h9.2a2 2 0 0 1 1.9 1.5L21 13'/%3E%3Cpath d='M3 13v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5h-5.5a2 2 0 0 1-2 1.5h-3a2 2 0 0 1-2-1.5z'/%3E%3C/svg%3E") center/contain no-repeat}

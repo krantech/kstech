@@ -1,0 +1,278 @@
+/*@1*/
+html[data-theme-style="obsidian-studio"] .navbar .nav-right .nav-more-btn{display:none!important;}
+html[data-theme-style="obsidian-studio"] .navbar .nav-right .nav-emo{display:none!important;}
+html[data-theme-style="obsidian-studio"] .navbar .nav-right .nav-home-extra{display:none!important;}
+html[data-theme-style="obsidian-studio"] .ks-msgr{--msgr-top:24px;--msgr-bottom:24px;}
+@media(max-width:760px){html[data-theme-style="obsidian-studio"] .ks-msgr{--msgr-top:58px;--msgr-bottom:78px;}
+}
+@media(min-width:761px){html[data-theme-style="obsidian-studio"] .ks-msgr{--ks-chat-top:0px;left:250px!important;}
+}
+@media(max-width:760px){html[data-theme-style="obsidian-studio"] .ks-msgr{--ks-chat-top:58px;}
+}
+
+html[data-theme-style="obsidian-studio"] .page-wrap.community-page{
+  max-width:none!important;width:100%!important;box-sizing:border-box;
+  padding-left:clamp(14px,3vw,56px)!important;padding-right:clamp(14px,3vw,56px)!important;
+}
+/*@2*/
+html[data-theme-style="obsidian-studio"]{
+  --ob-bg:#07090b; --ob-bg2:#0b0e11; --ob-panel:#0f1317; --ob-panel2:#13191e;
+  --ob-panel3:#192127; --ob-line:rgba(255,255,255,.075); --ob-line2:rgba(255,255,255,.14);
+  --ob-text:#f4f7f8; --ob-muted:#8b969f; --ob-dim:#5f6972;
+  --ob-accent:#c9ff4d; --ob-accent2:#a7dc35; --ob-soft:rgba(201,255,77,.085);
+  --ob-shadow:0 20px 60px rgba(0,0,0,.28); --ob-radius:18px;
+  font-family:'Manrope',sans-serif !important;
+}
+html[data-theme-style="obsidian-studio"] body{
+  font-family:'Manrope',sans-serif !important; background:
+    radial-gradient(circle at 78% -12%,rgba(201,255,77,.065),transparent 34rem),
+    radial-gradient(circle at -8% 72%,rgba(100,120,140,.035),transparent 30rem),var(--ob-bg) !important;
+  color:var(--ob-text)!important;
+}
+html[data-theme-style="obsidian-studio"] h1,html[data-theme-style="obsidian-studio"] h2,html[data-theme-style="obsidian-studio"] h3,
+html[data-theme-style="obsidian-studio"] h4,html[data-theme-style="obsidian-studio"] .nav-logo,
+html[data-theme-style="obsidian-studio"] .hero-title,html[data-theme-style="obsidian-studio"] .section-title,
+html[data-theme-style="obsidian-studio"] .page-header h2,html[data-theme-style="obsidian-studio"] .app-name,
+html[data-theme-style="obsidian-studio"] .settings-panel-title{
+  font-family:'Sora',sans-serif !important;
+}
+html[data-theme-style="obsidian-studio"] *{box-sizing:border-box}
+html[data-theme-style="obsidian-studio"] ::selection{background:var(--ob-accent);color:#060806}
+html[data-theme-style="obsidian-studio"] #stars{opacity:.10!important}
+@media(min-width:761px){html[data-theme-style="obsidian-studio"] .navbar{
+    position:fixed!important;left:0!important;top:0!important;bottom:0!important;width:250px!important;height:100vh!important;height:100dvh!important;
+    min-height:100vh!important;min-height:100dvh!important;padding:22px 14px!important;display:flex!important;flex-direction:column!important;
+    align-items:stretch!important;gap:14px!important;background:rgba(8,11,13,.96)!important;
+    border:0!important;border-right:1px solid var(--ob-line)!important;box-shadow:16px 0 55px rgba(0,0,0,.2)!important;
+    backdrop-filter:blur(24px)!important;-webkit-backdrop-filter:blur(24px)!important;z-index:1000!important;
+  }
+html[data-theme-style="obsidian-studio"] .nav-logo-wrap{
+    height:48px!important;padding:0 13px!important;display:flex!important;align-items:center!important;
+    border:1px solid var(--ob-line)!important;border-radius:14px!important;background:linear-gradient(145deg,#141a1f,#0d1115)!important;
+  }
+html[data-theme-style="obsidian-studio"] .nav-logo{font-size:1.08rem!important;letter-spacing:-.7px!important;color:var(--ob-text)!important;-webkit-text-fill-color:var(--ob-text)!important}
+html[data-theme-style="obsidian-studio"] .nav-logo::first-letter{color:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"] .nav-search-btn{
+    width:100%!important;height:42px!important;display:flex!important;justify-content:flex-start!important;align-items:center!important;
+    padding:0 12px!important;border-radius:12px!important;background:var(--ob-panel)!important;border:1px solid var(--ob-line)!important;color:var(--ob-muted)!important;
+  }
+html[data-theme-style="obsidian-studio"] .nav-search-btn:after{content:'Search  ·  Ctrl K';font:600 11px Manrope,sans-serif;color:var(--ob-dim);margin-left:9px}
+html[data-theme-style="obsidian-studio"] .nav-right{
+    flex:1!important;min-height:0!important;overflow-y:auto!important;overflow-x:hidden!important;display:flex!important;
+    flex-direction:column!important;align-items:stretch!important;gap:3px!important;padding-right:2px!important;
+  }
+html[data-theme-style="obsidian-studio"] .nav-link{
+    width:100%!important;min-height:42px!important;padding:0 12px!important;border-radius:11px!important;text-align:left!important;
+    color:#89949d!important;font:600 12.5px Manrope,sans-serif!important;display:flex!important;align-items:center!important;
+  }
+html[data-theme-style="obsidian-studio"] .nav-link:hover{background:var(--ob-panel2)!important;color:var(--ob-text)!important}
+html[data-theme-style="obsidian-studio"] .nav-link:focus-visible{outline:2px solid rgba(201,255,77,.5)!important}
+html[data-theme-style="obsidian-studio"] .nav-link.obsidian-active{background:var(--ob-soft)!important;color:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"] .theme-toggle{
+    width:100%!important;height:38px!important;margin-top:auto!important;border-radius:11px!important;background:var(--ob-panel)!important;border-color:var(--ob-line)!important;
+  }
+html[data-theme-style="obsidian-studio"] .theme-toggle:after{background:var(--ob-accent)!important;box-shadow:0 0 14px rgba(201,255,77,.2)!important}
+html[data-theme-style="obsidian-studio"] .settings-icon-btn{width:38px!important;height:38px!important;background:var(--ob-panel)!important;border-color:var(--ob-line)!important}
+html[data-theme-style="obsidian-studio"] #app{margin-left:250px!important;padding-top:0!important;min-height:100vh!important;min-height:100dvh!important}
+html[data-theme-style="obsidian-studio"] footer{margin-left:250px!important}
+}
+html[data-theme-style="obsidian-studio"] .hero{
+  min-height:100vh!important;min-height:100dvh!important;max-width:1320px!important;margin:0 auto!important;padding:110px clamp(28px,7vw,110px) 90px!important;
+  align-items:flex-start!important;justify-content:center!important;text-align:left!important;
+}
+html[data-theme-style="obsidian-studio"] .hero:before{
+  content:'';position:absolute;right:7%;top:17%;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,255,77,.11),transparent 62%);pointer-events:none;z-index:-1;
+}
+html[data-theme-style="obsidian-studio"] .hero-title{font-size:clamp(3.1rem,7vw,6.8rem)!important;line-height:.94!important;letter-spacing:-4.5px!important;font-weight:800!important;max-width:1000px!important}
+html[data-theme-style="obsidian-studio"] .hero-title .accent,html[data-theme-style="obsidian-studio"] .accent{color:var(--ob-accent)!important;-webkit-text-fill-color:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"] .hero-sub{max-width:670px!important;color:var(--ob-muted)!important;font-size:15px!important;line-height:1.85!important;margin-bottom:30px!important}
+html[data-theme-style="obsidian-studio"] .hero-badge{background:var(--ob-soft)!important;border-color:rgba(201,255,77,.2)!important;color:#a8b2ba!important}
+html[data-theme-style="obsidian-studio"] .hero-cta{justify-content:flex-start!important}
+html[data-theme-style="obsidian-studio"] .features{max-width:1320px!important;margin:0 auto!important;padding:100px clamp(24px,7vw,110px)!important}
+html[data-theme-style="obsidian-studio"] .section-label{font:700 11px Manrope,sans-serif!important;letter-spacing:1.8px!important;text-transform:uppercase!important;color:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"] .section-title{font-size:clamp(2rem,4vw,3.4rem)!important;letter-spacing:-2px!important}
+html[data-theme-style="obsidian-studio"] .feature-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+html[data-theme-style="obsidian-studio"] .feature-card{
+  min-height:205px!important;padding:24px!important;border-radius:var(--ob-radius)!important;text-align:left!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-end!important;
+  background:linear-gradient(145deg,rgba(255,255,255,.038),rgba(255,255,255,.008)),var(--ob-panel)!important;border:1px solid var(--ob-line)!important;box-shadow:var(--ob-shadow)!important;
+}
+html[data-theme-style="obsidian-studio"] .feature-card:hover{transform:translateY(-5px)!important;border-color:rgba(201,255,77,.32)!important;background:linear-gradient(145deg,rgba(201,255,77,.065),rgba(255,255,255,.008)),var(--ob-panel)!important}
+html[data-theme-style="obsidian-studio"] .feat-icon{width:48px!important;height:48px!important;border-radius:14px!important;background:var(--ob-panel3)!important;border:1px solid var(--ob-line)!important;display:flex!important;align-items:center!important;justify-content:center!important;margin-bottom:auto!important}
+html[data-theme-style="obsidian-studio"] .feat-title{margin-top:26px!important;font:700 15px Sora,sans-serif!important;color:var(--ob-text)!important}
+html[data-theme-style="obsidian-studio"] .feat-desc{font-size:12.5px!important;color:var(--ob-muted)!important;margin-top:5px!important}
+html[data-theme-style="obsidian-studio"] .page-wrap{max-width:1320px!important;margin:0 auto!important;padding:76px clamp(22px,6vw,90px) 110px!important}
+html[data-theme-style="obsidian-studio"] .page-header{margin-bottom:34px!important;align-items:flex-end!important}
+html[data-theme-style="obsidian-studio"] .page-header h2{font-size:clamp(2rem,4vw,3.2rem)!important;letter-spacing:-2px!important}
+html[data-theme-style="obsidian-studio"] .apps-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+html[data-theme-style="obsidian-studio"] .app-card{
+  min-height:116px!important;padding:20px!important;border-radius:var(--ob-radius)!important;background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.008)),var(--ob-panel)!important;border:1px solid var(--ob-line)!important;box-shadow:0 12px 35px rgba(0,0,0,.16)!important;
+  transition:transform .18s ease,border-color .18s ease,background .18s ease!important;
+}
+html[data-theme-style="obsidian-studio"] .app-card:hover{transform:translateY(-4px)!important;border-color:rgba(201,255,77,.32)!important;background:linear-gradient(145deg,rgba(201,255,77,.05),rgba(255,255,255,.008)),var(--ob-panel)!important}
+html[data-theme-style="obsidian-studio"] .app-icon{width:56px!important;height:56px!important;border-radius:16px!important;background:var(--ob-panel3)!important;border-color:var(--ob-line2)!important}
+html[data-theme-style="obsidian-studio"] .app-name{font:700 14px Sora,sans-serif!important;color:var(--ob-text)!important}
+html[data-theme-style="obsidian-studio"] .app-desc{color:var(--ob-muted)!important;font-size:12px!important}
+html[data-theme-style="obsidian-studio"] .app-arrow{color:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"] .pdf-grid{gap:14px!important}
+html[data-theme-style="obsidian-studio"] .pdf-tool-card,html[data-theme-style="obsidian-studio"] .inner-card,html[data-theme-style="obsidian-studio"] .card,html[data-theme-style="obsidian-studio"] .admin-card,html[data-theme-style="obsidian-studio"] .community-composer{
+  border-radius:var(--ob-radius)!important;background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.008)),var(--ob-panel)!important;border-color:var(--ob-line)!important;box-shadow:0 12px 35px rgba(0,0,0,.15)!important
+}
+html[data-theme-style="obsidian-studio"] .btn{min-height:42px!important;border-radius:12px!important;font:700 12.5px Manrope,sans-serif!important;letter-spacing:.05px!important}
+html[data-theme-style="obsidian-studio"] .btn-primary{background:var(--ob-accent)!important;color:#080a06!important;border-color:var(--ob-accent)!important;box-shadow:0 9px 28px rgba(201,255,77,.13)!important}
+html[data-theme-style="obsidian-studio"] .btn-primary:hover{transform:translateY(-2px)!important;box-shadow:0 13px 34px rgba(201,255,77,.2)!important}
+html[data-theme-style="obsidian-studio"] .btn-secondary,html[data-theme-style="obsidian-studio"] .btn-ghost{background:var(--ob-panel)!important;color:var(--ob-text)!important;border-color:var(--ob-line2)!important}
+html[data-theme-style="obsidian-studio"] .btn-secondary:hover,html[data-theme-style="obsidian-studio"] .btn-ghost:hover{color:var(--ob-accent)!important;background:var(--ob-soft)!important;border-color:rgba(201,255,77,.35)!important}
+html[data-theme-style="obsidian-studio"] input,html[data-theme-style="obsidian-studio"] textarea,html[data-theme-style="obsidian-studio"] select,html[data-theme-style="obsidian-studio"] .ks-input{
+  background:#0a0e11!important;color:var(--ob-text)!important;border:1px solid var(--ob-line2)!important;border-radius:12px!important;font-family:Manrope,sans-serif!important
+}
+html[data-theme-style="obsidian-studio"] input:focus,html[data-theme-style="obsidian-studio"] textarea:focus,html[data-theme-style="obsidian-studio"] select:focus,html[data-theme-style="obsidian-studio"] .ks-input:focus{border-color:rgba(201,255,77,.55)!important;box-shadow:0 0 0 3px rgba(201,255,77,.07)!important;outline:0!important}
+html[data-theme-style="obsidian-studio"] .settings-menu-item,html[data-theme-style="obsidian-studio"] .modal-box,html[data-theme-style="obsidian-studio"] .modal-content,html[data-theme-style="obsidian-studio"] .settings-panel,html[data-theme-style="obsidian-studio"] .settings-card{
+  background:#0c1115!important;color:var(--ob-text)!important;border-color:var(--ob-line2)!important;border-radius:20px!important;box-shadow:0 28px 90px rgba(0,0,0,.42)!important
+}
+html[data-theme-style="obsidian-studio"] .settings-menu-item:hover{background:var(--ob-soft)!important;border-color:rgba(201,255,77,.34)!important}
+html[data-theme-style="obsidian-studio"] .ks-switch{background:var(--ob-panel3)!important;border-color:var(--ob-line2)!important}
+html[data-theme-style="obsidian-studio"] .ks-switch.active{background:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"] footer{background:#060809!important;border-color:var(--ob-line)!important;color:var(--ob-muted)!important}
+html[data-theme-style="obsidian-studio"] footer strong{color:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"] .settings-drawer{
+  background:#0a0e12!important;border-left:1px solid var(--ob-line2)!important;box-shadow:-30px 0 90px rgba(0,0,0,.35)!important
+}
+html[data-theme-style="obsidian-studio"] .settings-drawer-header{border-bottom-color:var(--ob-line)!important;background:#0b0f13!important}
+html[data-theme-style="obsidian-studio"] .settings-close-btn{border-radius:10px!important;background:var(--ob-panel)!important;border-color:var(--ob-line)!important}
+@media(max-width:760px){html[data-theme-style="obsidian-studio"] body{padding-bottom:78px!important}
+html[data-theme-style="obsidian-studio"] .navbar{
+    position:sticky!important;top:0!important;height:58px!important;min-height:58px!important;padding:0 14px!important;
+    background:rgba(7,9,11,.94)!important;border-bottom:1px solid var(--ob-line)!important;box-shadow:0 10px 35px rgba(0,0,0,.22)!important;
+    z-index:1000!important
+  }
+html[data-theme-style="obsidian-studio"] .nav-logo{font:800 1rem Sora,sans-serif!important;color:var(--ob-text)!important;-webkit-text-fill-color:var(--ob-text)!important}
+html[data-theme-style="obsidian-studio"] .nav-right{display:none!important}
+html[data-theme-style="obsidian-studio"] .nav-mobile-right{display:flex!important;gap:6px!important}
+html[data-theme-style="obsidian-studio"] .nav-grid-btn{width:36px!important;height:36px!important;padding:0!important;border-radius:11px!important;font-size:0!important;background:var(--ob-panel)!important;border-color:var(--ob-line)!important}
+html[data-theme-style="obsidian-studio"] .nav-grid-btn-icon{font-size:15px!important}
+html[data-theme-style="obsidian-studio"] .theme-toggle{width:36px!important;height:36px!important;border-radius:11px!important;background:var(--ob-panel)!important;border-color:var(--ob-line)!important}
+html[data-theme-style="obsidian-studio"] .theme-toggle:after{display:none!important}
+html[data-theme-style="obsidian-studio"] .settings-icon-btn{width:36px!important;height:36px!important;border-radius:11px!important;background:var(--ob-panel)!important;border-color:var(--ob-line)!important}
+html[data-theme-style="obsidian-studio"] .nav-search-btn{width:36px!important;height:36px!important;border-radius:11px!important;padding:0!important;background:var(--ob-panel)!important;border-color:var(--ob-line)!important}
+html[data-theme-style="obsidian-studio"] .nav-search-btn:after{display:none!important}
+html[data-theme-style="obsidian-studio"] #app{margin-left:0!important;padding-top:0!important}
+html[data-theme-style="obsidian-studio"] footer{margin-left:0!important;padding-bottom:92px!important}
+html[data-theme-style="obsidian-studio"] #obsidianBottomNav{
+    position:fixed;left:10px;right:10px;bottom:10px;height:62px;z-index:2000;display:grid;grid-template-columns:repeat(5,1fr);gap:5px;
+    padding:5px;border:1px solid var(--ob-line2);border-radius:20px;background:rgba(10,14,17,.95);box-shadow:0 20px 60px rgba(0,0,0,.45);backdrop-filter:blur(20px)
+  }
+html[data-theme-style="obsidian-studio"] #obsidianBottomNav button{border:0;background:transparent;color:#78838c;border-radius:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:700 9px Manrope,sans-serif;min-width:0}
+html[data-theme-style="obsidian-studio"] #obsidianBottomNav button .ob-nav-icon{font-size:17px;line-height:1}
+html[data-theme-style="obsidian-studio"] #obsidianBottomNav button.active{background:var(--ob-soft);color:var(--ob-accent)}
+html[data-theme-style="obsidian-studio"] .hero{min-height:calc(100vh - 58px)!important;min-height:calc(100dvh - 58px)!important;padding:72px 20px 54px!important;text-align:left!important;align-items:flex-start!important}
+html[data-theme-style="obsidian-studio"] .hero:before{width:360px;height:360px;right:-100px;top:10%}
+html[data-theme-style="obsidian-studio"] .hero-title{font-size:clamp(2.75rem,13vw,4.6rem)!important;line-height:.97!important;letter-spacing:-2.8px!important}
+html[data-theme-style="obsidian-studio"] .hero-sub{font-size:13.5px!important;line-height:1.75!important}
+html[data-theme-style="obsidian-studio"] .hero-cta{width:100%!important;display:grid!important;grid-template-columns:1fr!important;gap:8px!important}
+html[data-theme-style="obsidian-studio"] .hero-cta .btn{width:100%!important}
+html[data-theme-style="obsidian-studio"] .features{padding:70px 18px!important}
+html[data-theme-style="obsidian-studio"] .feature-grid{grid-template-columns:1fr!important;gap:9px!important}
+html[data-theme-style="obsidian-studio"] .feature-card{min-height:150px!important;padding:20px!important}
+html[data-theme-style="obsidian-studio"] .page-wrap{padding:32px 15px 75px!important}
+html[data-theme-style="obsidian-studio"] .page-header{margin-bottom:22px!important}
+html[data-theme-style="obsidian-studio"] .page-header h2{font-size:clamp(1.8rem,9vw,2.6rem)!important;letter-spacing:-1.5px!important}
+html[data-theme-style="obsidian-studio"] .apps-grid{grid-template-columns:1fr!important;gap:9px!important}
+html[data-theme-style="obsidian-studio"] .app-card{min-height:92px!important;padding:15px!important;border-radius:16px!important}
+html[data-theme-style="obsidian-studio"] .app-icon{width:48px!important;height:48px!important;border-radius:14px!important}
+html[data-theme-style="obsidian-studio"] .about-section{padding:72px 20px!important}
+html[data-theme-style="obsidian-studio"] .contact-strip{padding:65px 20px!important}
+html[data-theme-style="obsidian-studio"] .settings-drawer{left:0!important;right:0!important;bottom:0!important;top:auto!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:88vh!important;border:1px solid var(--ob-line2)!important;border-radius:26px 26px 0 0!important;transform:translateY(110%)!important}
+html[data-theme-style="obsidian-studio"] .settings-drawer.open{transform:translateY(0)!important}
+html[data-theme-style="obsidian-studio"] #ksChatFab{bottom:86px!important}
+html[data-theme-style="obsidian-studio"] .settings-drawer-header{border-radius:26px 26px 0 0!important}
+}
+@media(max-width:390px){html[data-theme-style="obsidian-studio"] .hero{padding-left:17px!important;padding-right:17px!important}
+html[data-theme-style="obsidian-studio"] #obsidianBottomNav{left:6px;right:6px}
+}
+html[data-theme-style="obsidian-studio"] .obsidian-theme-selector{
+  display:flex;align-items:center;gap:12px;width:100%;padding:14px 15px;margin:0 0 10px;border-radius:15px;
+  background:linear-gradient(145deg,rgba(201,255,77,.09),rgba(201,255,77,.025));border:1px solid rgba(201,255,77,.22);color:var(--ob-text);cursor:pointer;text-align:left
+}
+html[data-theme-style="obsidian-studio"] .obsidian-theme-selector strong{font:700 13px Sora,sans-serif;display:block}
+html[data-theme-style="obsidian-studio"] .obsidian-theme-selector span{font-size:11px;color:var(--ob-muted);display:block;margin-top:2px}
+@media(min-width:761px){html[data-theme-style="obsidian-studio"] .navbar{transition:transform .28s cubic-bezier(.4,0,.2,1)!important}
+html[data-theme-style="obsidian-studio"] #app,
+  html[data-theme-style="obsidian-studio"] footer{transition:margin-left .28s cubic-bezier(.4,0,.2,1)!important}
+html[data-theme-style="obsidian-studio"][data-ob-sidebar="closed"] .navbar{transform:translateX(-100%)!important;box-shadow:none!important}
+html[data-theme-style="obsidian-studio"][data-ob-sidebar="closed"] #app,
+  html[data-theme-style="obsidian-studio"][data-ob-sidebar="closed"] footer{margin-left:0!important}
+html[data-theme-style="obsidian-studio"] #obsidianSidebarToggle{
+    display:flex;align-items:center;justify-content:center;position:fixed;top:14px;left:262px;width:38px;height:38px;z-index:1001;
+    border-radius:12px;border:1px solid var(--ob-line2);background:rgba(12,17,21,.92);color:var(--ob-muted);cursor:pointer;padding:0;
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:left .28s cubic-bezier(.4,0,.2,1),color .15s,border-color .15s,background .15s
+  }
+html[data-theme-style="obsidian-studio"] #obsidianSidebarToggle:hover{color:var(--ob-accent);border-color:rgba(201,255,77,.4);background:var(--ob-soft)}
+html[data-theme-style="obsidian-studio"] #obsidianSidebarToggle svg{transition:transform .28s}
+html[data-theme-style="obsidian-studio"][data-ob-sidebar="closed"] #obsidianSidebarToggle{left:14px}
+html[data-theme-style="obsidian-studio"][data-ob-sidebar="closed"] #obsidianSidebarToggle svg{transform:rotate(180deg)}
+}
+html[data-theme-style="obsidian-studio"][data-theme="light"]{
+  --ob-bg:#f4f6f1; --ob-bg2:#eceee8; --ob-panel:#ffffff; --ob-panel2:#f1f3ee; --ob-panel3:#e7eae0;
+  --ob-line:rgba(20,30,10,.09); --ob-line2:rgba(20,30,10,.16);
+  --ob-text:#12160e; --ob-muted:#586152; --ob-dim:#8a9382;
+  --ob-accent:#4d7c0f; --ob-accent2:#3d6309; --ob-soft:rgba(77,124,15,.10);
+  --ob-shadow:0 18px 50px rgba(30,45,10,.10);
+}
+html[data-theme-style="obsidian-studio"][data-theme="light"] body{background:radial-gradient(circle at 78% -12%,rgba(150,200,40,.14),transparent 34rem),radial-gradient(circle at -8% 72%,rgba(120,140,100,.08),transparent 30rem),var(--ob-bg)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] ::selection{background:var(--ob-accent);color:#fff}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .navbar{background:rgba(250,251,247,.95)!important;box-shadow:12px 0 40px rgba(30,45,10,.07)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .nav-logo-wrap{background:linear-gradient(145deg,#ffffff,#f0f2ea)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .nav-link{color:var(--ob-muted)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .nav-link:hover{background:var(--ob-panel2)!important;color:var(--ob-text)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .nav-link.obsidian-active{background:var(--ob-soft)!important;color:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .hero-badge{color:#4b5546!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .hero:before{background:radial-gradient(circle,rgba(150,200,40,.20),transparent 62%)}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .feature-card,html[data-theme-style="obsidian-studio"][data-theme="light"] .app-card,html[data-theme-style="obsidian-studio"][data-theme="light"] .pdf-tool-card,html[data-theme-style="obsidian-studio"][data-theme="light"] .inner-card,html[data-theme-style="obsidian-studio"][data-theme="light"] .card,html[data-theme-style="obsidian-studio"][data-theme="light"] .admin-card,html[data-theme-style="obsidian-studio"][data-theme="light"] .community-composer{box-shadow:0 10px 30px rgba(30,45,10,.07)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .feature-card:hover,html[data-theme-style="obsidian-studio"][data-theme="light"] .app-card:hover{background:linear-gradient(145deg,rgba(77,124,15,.07),rgba(255,255,255,0)),var(--ob-panel)!important;border-color:rgba(77,124,15,.4)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .btn-primary{color:#ffffff!important;box-shadow:0 9px 26px rgba(77,124,15,.22)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .btn-primary:hover{box-shadow:0 13px 32px rgba(77,124,15,.30)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .btn-secondary:hover,html[data-theme-style="obsidian-studio"][data-theme="light"] .btn-ghost:hover{border-color:rgba(77,124,15,.4)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] input,html[data-theme-style="obsidian-studio"][data-theme="light"] textarea,html[data-theme-style="obsidian-studio"][data-theme="light"] select,html[data-theme-style="obsidian-studio"][data-theme="light"] .ks-input{background:#ffffff!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] input:focus,html[data-theme-style="obsidian-studio"][data-theme="light"] textarea:focus,html[data-theme-style="obsidian-studio"][data-theme="light"] select:focus,html[data-theme-style="obsidian-studio"][data-theme="light"] .ks-input:focus{border-color:rgba(77,124,15,.6)!important;box-shadow:0 0 0 3px rgba(77,124,15,.12)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .settings-menu-item,html[data-theme-style="obsidian-studio"][data-theme="light"] .modal-box,html[data-theme-style="obsidian-studio"][data-theme="light"] .modal-content,html[data-theme-style="obsidian-studio"][data-theme="light"] .settings-panel,html[data-theme-style="obsidian-studio"][data-theme="light"] .settings-card{background:#ffffff!important;box-shadow:0 20px 60px rgba(30,45,10,.14)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .settings-menu-item:hover{border-color:rgba(77,124,15,.4)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .settings-drawer{background:#fbfcf8!important;box-shadow:-20px 0 60px rgba(30,45,10,.14)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .settings-drawer-header{background:#f3f5ef!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] footer{background:#eceee8!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .theme-toggle:after{box-shadow:0 0 12px rgba(77,124,15,.25)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] #obsidianSidebarToggle{background:rgba(255,255,255,.95)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] #obsidianSidebarToggle:hover{border-color:rgba(77,124,15,.4)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] #obsidianBottomNav{background:rgba(255,255,255,.96)!important;box-shadow:0 14px 40px rgba(30,45,10,.18)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] #obsidianBottomNav button{color:var(--ob-muted)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] #obsidianBottomNav button.active{background:var(--ob-soft)!important;color:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .back-btn{background:var(--ob-panel)!important;color:var(--ob-muted)!important;border:1px solid var(--ob-line2)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .back-btn:hover{color:var(--ob-accent)!important;background:var(--ob-soft)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .nav-search-btn{color:var(--ob-muted)!important}
+html[data-theme-style="obsidian-studio"][data-theme="light"] .nav-grid-btn,html[data-theme-style="obsidian-studio"][data-theme="light"] .settings-icon-btn,html[data-theme-style="obsidian-studio"][data-theme="light"] .theme-toggle{color:var(--ob-text)!important}
+html[data-theme-style="obsidian-studio"] .settings-drawer:not(.open){box-shadow:none!important}
+/*@3*/
+html[data-theme-style="obsidian-studio"] body button.ks-switch.ks-switch.ks-switch.on{background:var(--ob-accent,var(--accent))!important}
+/*@4*/
+@media(max-width:760px){html[data-ks-bbar="off"][data-theme-style="obsidian-studio"] body{padding-bottom:0!important}
+html[data-ks-bbar="off"][data-theme-style="obsidian-studio"] footer{padding-bottom:30px!important}
+html[data-ks-bbar="off"][data-theme-style="obsidian-studio"] #ksChatFab{bottom:18px!important}
+html[data-ks-bbar="off"][data-theme-style="obsidian-studio"] .ks-msgr{--msgr-bottom:0px}
+}
+/*@5*/
+html[data-theme-style="obsidian-studio"] #ksAdminBg::before{top:0}
+/*@6*/
+
+html[data-theme-style="obsidian-studio"] .nav-logo,html[data-theme-style="obsidian-studio"] .hero-title{text-transform:uppercase!important}
+/*@7*/
+html:root[data-theme-style="obsidian-studio"]{--ksfs-top:0px}
+/*@8*/
+html[data-cfb-accent][data-theme-style="obsidian-studio"]{--ob-accent:var(--cfb-a)!important}
+/*@9*/
+html[data-theme-style="obsidian-studio"] .navbar .nav-comm-btn{display:none!important}
+/*@10*/
+@media(max-width:760px){html[data-theme-style="obsidian-studio"]:root:root:root:root #obsidianBottomNav button.active{transform:none!important;background:transparent!important;box-shadow:none!important;color:var(--ob-accent)!important}
+html[data-theme-style="obsidian-studio"]:root:root:root:root #obsidianBottomNav button .ob-nav-icon{display:block;transition:transform .28s cubic-bezier(.3,1.5,.5,1),filter .25s}
+html[data-theme-style="obsidian-studio"]:root:root:root:root #obsidianBottomNav button.active .ob-nav-icon{transform:translateY(-9px) scale(1.32)!important;filter:drop-shadow(0 4px 5px color-mix(in srgb,var(--ob-accent) 45%,transparent))}
+html[data-theme-style="obsidian-studio"]:root:root:root:root #obsidianBottomNav,html[data-theme-style="obsidian-studio"]:root:root:root:root #obsidianBottomNav *{overflow:visible}
+}

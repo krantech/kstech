@@ -1,0 +1,58 @@
+/*@1*/
+body.theme-futuristic{
+  --accent:#00E5FF; --accent2:#00B8CC; --accent-glow:rgba(0,229,255,0.35);
+}
+html[data-theme="dark"] body.theme-futuristic{
+  --bg:#050810; --bg2:#070C18; --surface:#0B1220; --surface2:#101A2E;
+  --border:rgba(0,229,255,0.25); --text:#E8FBFF; --muted:#7FA8C9; --sub:#4A6B8A;
+}
+html[data-theme="light"] body.theme-futuristic{
+  --bg:#EAF6FF; --bg2:#DCEFFB; --surface:#FFFFFF; --surface2:#F0F9FF;
+  --border:rgba(0,153,204,0.35); --text:#052A38; --muted:#3D6E80; --sub:#7FA8B8;
+}
+body.theme-futuristic, body.theme-futuristic input, body.theme-futuristic textarea, body.theme-futuristic select{
+  font-family:'Rajdhani',sans-serif !important;letter-spacing:.02em;
+}
+body.theme-futuristic h1,body.theme-futuristic h2,body.theme-futuristic h3,
+body.theme-futuristic .nav-logo,body.theme-futuristic .settings-menu-text strong{
+  text-transform:uppercase;letter-spacing:.06em;
+}
+body.theme-futuristic{
+  background-image:
+    linear-gradient(rgba(127,127,127,0.08) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(127,127,127,0.08) 1px,transparent 1px);
+  background-size:34px 34px;
+}
+body.theme-futuristic #stars{display:none;}
+body.theme-futuristic .inner-card,
+body.theme-futuristic .about-card,
+body.theme-futuristic .cycle-stat,
+body.theme-futuristic .cycle-result-box,
+body.theme-futuristic .settings-menu-item,
+body.theme-futuristic .settings-row,
+body.theme-futuristic .app-card,
+body.theme-futuristic .modal-box,
+body.theme-futuristic .settings-drawer{
+  border-radius:4px !important;
+  border-color:var(--accent) !important;
+  box-shadow:0 0 18px var(--accent-glow) !important;
+}
+body.theme-futuristic .btn,
+body.theme-futuristic .settings-btn,
+body.theme-futuristic .easy-exit,
+body.theme-futuristic .easy-tile{
+  border-radius:3px !important;
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+  text-transform:uppercase;letter-spacing:.07em;
+}
+body.theme-futuristic .btn-primary{
+  background:linear-gradient(135deg,var(--accent),var(--accent2)) !important;
+  border:none !important;box-shadow:0 0 16px var(--accent-glow) !important;
+}
+body.theme-futuristic .ks-switch,
+body.theme-futuristic .palette-swatch,
+body.theme-futuristic .pos-btn,
+body.theme-futuristic .easy-icon,
+body.theme-futuristic .app-icon{
+  border-radius:3px !important;
+}
